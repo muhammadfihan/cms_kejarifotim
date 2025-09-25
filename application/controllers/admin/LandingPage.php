@@ -23,7 +23,7 @@ class LandingPage extends CI_Controller
 		$data['tbl_main'] = $this->m_main->get_main();
 		$data['tbl_end'] = $this->m_end->get_end();
 		$data['layanan'] = $this->M_layanan->get_all();
-		$this->load->view('admin/cms/v_landing_page', $data);
+		$this->load->view('admin/v_landing_page', $data);
 	}
 
 	public function update()

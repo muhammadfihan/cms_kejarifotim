@@ -1,24 +1,24 @@
 <?php
-// function get_CURL($url)
-// {
-//   $curl = curl_init();
-//   curl_setopt($curl, CURLOPT_URL, $url);
-//   curl_setopt($curl, CURLOPT_RETURNTRANSFER, 2);
-//   $result = curl_exec($curl);
-//   curl_close($curl);
+function get_CURL($url)
+{
+  $curl = curl_init();
+  curl_setopt($curl, CURLOPT_URL, $url);
+  curl_setopt($curl, CURLOPT_RETURNTRANSFER, 2);
+  $result = curl_exec($curl);
+  curl_close($curl);
 
-//   return json_decode($result, true);
-// }
-// $result = get_CURL('https://www.googleapis.com/youtube/v3/channels?part=snippet,contentDetails,statistics&id=UC7x5qsM6Ce_-QOp7cpOg1-g&key=AIzaSyBhHERxr4iId5Bphiw3U5C8Qr3SMZ0k5PY');
+  return json_decode($result, true);
+}
+$result = get_CURL('https://www.googleapis.com/youtube/v3/channels?part=snippet,contentDetails,statistics&id=UC7x5qsM6Ce_-QOp7cpOg1-g&key=AIzaSyBhHERxr4iId5Bphiw3U5C8Qr3SMZ0k5PY');
 
-// $youtubeProfilePic = $result['items'][0]['snippet']['thumbnails']['medium']['url'];
-// $channelName = $result['items'][0]['snippet']['title'];
-// $subscriber = $result['items'][0]['statistics']['subscriberCount'];
+$youtubeProfilePic = $result['items'][0]['snippet']['thumbnails']['medium']['url'];
+$channelName = $result['items'][0]['snippet']['title'];
+$subscriber = $result['items'][0]['statistics']['subscriberCount'];
 
-// // latest Video
-// $urlLatesVideo = 'https://www.googleapis.com/youtube/v3/search?key=AIzaSyBhHERxr4iId5Bphiw3U5C8Qr3SMZ0k5PY&channelId=UC7x5qsM6Ce_-QOp7cpOg1-g&maxResults=2&order=date&part=snippet';
-// $result = get_CURL($urlLatesVideo);
-// $latesVideoId = $result['items'][0]['id']['videoId'];
+// latest Video
+$urlLatesVideo = 'https://www.googleapis.com/youtube/v3/search?key=AIzaSyBhHERxr4iId5Bphiw3U5C8Qr3SMZ0k5PY&channelId=UC7x5qsM6Ce_-QOp7cpOg1-g&maxResults=2&order=date&part=snippet';
+$result = get_CURL($urlLatesVideo);
+$latesVideoId = $result['items'][0]['id']['videoId'];
 // Instagram
 ?>
 

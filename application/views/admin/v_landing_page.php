@@ -74,15 +74,20 @@ $jum_komentar = $query1->num_rows();
           </li>
           <li class="treeview active">
             <a href="#">
-              <i class="fa fa-newspaper-o"></i>
+              <i class="fa fa-file-text"></i>
               <span>Content Management</span>
               <span class="pull-right-container">
                 <i class="fa fa-angle-left pull-right"></i>
               </span>
             </a>
             <ul class="treeview-menu">
-              <li class="active"><a href="<?php echo base_url() . 'admin/landingpage' ?>"><i class="fa fa-list"></i>
-                  Landing Page</a></li>
+              <li class="active"><a href="<?php echo base_url() . 'admin/landingpage' ?>"><i class="fa fa-desktop"></i> Landing Page</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmspidum' ?>"><i class="fa fa-gavel"></i> Pidum</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmspidsus' ?>"><i class="fa fa-balance-scale"></i> Pidsus</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmsdatun' ?>"><i class="fa fa-file-text"></i> Datun</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmspembinaan' ?>"><i class="fa fa-users"></i> Pembinaan</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmsintelijen' ?>"><i class="fa fa-search"></i> Intelijen</a></li>
+              <li><a href="<?php echo base_url() . 'admin/cmspapbb' ?>"><i class="fa fa-archive"></i> PAPBB</a></li>
             </ul>
           </li>
           <li>

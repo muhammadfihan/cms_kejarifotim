@@ -1,0 +1,22 @@
+# Composer vendor folder
+/vendor/
+
+# CodeIgniter system folder kalau kamu pakai versi release
+/system/
+
+# Uploads atau storage (opsional, kalau tidak mau diupload)
+uploads/
+assets/uploads/
+
+# Konfigurasi sensitif
+application/config/config.php
+application/config/database.php
+
+# IDE / OS
+.idea/
+*.swp
+*.swo
+*.log
+*.bak
+.DS_Store
+Thumbs.db
